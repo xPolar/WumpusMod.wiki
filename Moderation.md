@@ -1,16 +1,4 @@
 ![Banner](https://cdn.discordapp.com/attachments/600914805619949588/601230466011627550/WumpusCop597582790040485929_Moderation.png)
-# Permissions The Bot Requires
-Make sure the bot has all the proper permissions, feel free to check them in the following list
-
-| Permission | Reason |
-| ---------- | ------ |
-| Delete Message(s) | Purge command. |
-| Kick Member(s) | Kick command. |
-| Ban Member(s) | Ban / Unban / Softban commands. |
-| Manage Role(s) | Mute commands. |
-| Embed Links | Embeds |
-| Read and Send Message(s) | DUH |
-
 # Commands And Explanations
 Each command has it's core purpose, some of these commands are a little bit harder to understand then the rest. Feel free to reference this table whenever you get confused!
 
